@@ -31,7 +31,10 @@ class MyApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
       home: Scaffold(
-        
+        appBar: AppBar(
+          backgroundColor: Colors.amber,
+          title: Text("data"),
+        ),
       )
     );
   }
